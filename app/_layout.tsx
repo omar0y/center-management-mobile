@@ -7,7 +7,6 @@ import { useFonts, Cairo_400Regular, Cairo_500Medium, Cairo_600SemiBold, Cairo_7
 import * as SplashScreen from 'expo-splash-screen';
 import { DatabaseProvider } from '@contexts/DatabaseContext';
 import { AuthProvider } from '@contexts/AuthContext';
-import '../nativewind-env';
 
 // Force RTL for Arabic
 I18nManager.allowRTL(true);
